@@ -5,7 +5,7 @@
 > verifies each token **on-chain via Solana RPC** — then scores it and flags
 > the risks. No wallet, no signing, no trading. Research only.
 
-**Demo video (92 s):** [watch on YouTube](https://www.youtube.com/watch?v=REPLACE_WITH_UPLOAD) *(upload pending — the mp4 is delivered with this submission for upload)*
+**Demo video (92 s):** [watch on YouTube](https://youtu.be/wydKpDz8vwI)
 
 ## What it does
 
