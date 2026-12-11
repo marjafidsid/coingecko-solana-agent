@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="408" font-family="DejaVu Sans Mono, monospace" font-size="15">
+<rect width="100%" height="100%" rx="8" fill="#0d1117"/>
+<circle cx="28" cy="26" r="6" fill="#ff5f56"/>
+<circle cx="52" cy="26" r="6" fill="#ffbd2e"/>
+<circle cx="76" cy="26" r="6" fill="#27c93f"/>
+<text x="104" y="31" fill="#8b949e">examples/sample-run.md</text>
+<line x1="0" y1="48" x2="980" y2="48" stroke="#30363d"/>
+<text x="24" y="70" fill="#58a6ff"># SolScreener — Solana Token Scan</text>
+<text x="24" y="93" fill="#e6edf3"></text>
+<text x="24" y="116" fill="#e6edf3">Generated: 2026-12-11 10:28 UTC · Data: CoinGecko API, GeckoTerminal, Solana RPC (all live, no invented figures)</text>
+<text x="24" y="139" fill="#e6edf3"></text>
+<text x="24" y="162" fill="#e6edf3">| # | Token | Price | 24h | 7d | Mkt Cap | Vol 24h | Liquidity | Top-10 | Score | Verdict |</text>
+<text x="24" y="185" fill="#e6edf3">|---|-------|-------|-----|----|---------|---------|-----------|--------|-------|---------|</text>
+<text x="24" y="208" fill="#e6edf3">| 1 | **USDT** (Tether) | $1.00 | -0.02% | +0.08% | $171.81B | $41.78B | $91.62M | n/a | — | **SKIP** |</text>
+<text x="24" y="231" fill="#e6edf3">| 2 | **USDC** (USDC) | $1.00 | -0.02% | +0.06% | $69.61B | $12.60B | $290.20M | n/a | — | **SKIP** |</text>
+<text x="24" y="254" fill="#e6edf3">| 3 | **SOL** (Solana) | $57.38 | -3.97% | -14.41% | $34.08B | $2.47B | n/a | n/a | 60.1 | **WATCH** |</text>
+<text x="24" y="277" fill="#e6edf3">| 4 | **USD1** (USD1) | $1.00 | -0.00% | +0.05% | $2.09B | $512.22M | $22.72M | n/a | — | **SKIP** |</text>
+<text x="24" y="300" fill="#ff7b72">| 5 | **CBBTC** (Coinbase Wrapped BTC) | $46.8K | -2.14% | -8.26% | $5.00B | $399.68M | $8.88M | n/a | 56.1 | **AVOID** |</text>
+<text x="24" y="323" fill="#e6edf3"></text>
+<text x="24" y="346" fill="#e6edf3">## Flags &amp; notes</text>
+<text x="24" y="369" fill="#e6edf3"></text>
+</svg>

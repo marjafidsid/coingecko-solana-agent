@@ -1,0 +1,52 @@
+## SolScreener — scan
+$ python main.py scan --limit 5
+
+TOKEN                PRICE      24H        MCAP     VOL 24H         LIQ  TOP10  SCORE  VERDICT
+USDT                 $1.00   -0.02%    $171.82B     $41.77B     $91.64M    n/a      —  SKIP
+USDC                 $1.00   -0.02%    $69.62B     $12.62B    $290.31M    n/a      —  SKIP
+SOL                 $57.27   -4.15%     $34.03B      $2.47B         n/a    n/a   60.0  WATCH
+USD1                 $1.00   -0.00%      $2.09B    $512.55M     $22.71M    n/a      —  SKIP
+CBBTC               $46.8K   -2.31%      $4.99B    $398.99M      $8.90M    n/a   56.1  AVOID
+
+  ℹ️ SOL: NATIVE_ASSET — no mint/freeze authority by design.
+  🔴 CBBTC: MINT_AUTHORITY_LIVE — supply can be inflated.
+  🔴 CBBTC: FREEZE_AUTHORITY_LIVE — accounts can be frozen.
+## SolScreener — check BONK
+$ python main.py check BONK
+
+=== Bonk (BONK) ===
+Mint: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+Score: 71.6 / 100 — Verdict: STRONG
+Price: $0.00000185  24h -1.22%  7d -6.39%
+Market cap: $162.94M  Volume 24h: $13.96M
+Top-pool reserves: $1.30M  Pool 24h volume: $417.6K
+Mint authority: revoked ✅
+Freeze authority: revoked ✅
+Breakdown: momentum_25=11.6, volume_20=15.0,
+  liquidity_20=20.0, holders_20=10.0, security_15=15.0
+## SolScreener — trending
+$ python main.py trending
+
+Trending on CoinGecko right now:
+   1. Bitcoin (BTC)  price 46927.43  24h -1.78%  mcap rank #1
+   2. Predict.fun (PREDICT)  price 0.69  24h 0%  mcap rank #217
+   3. Bitway (BTW)  price 4.22  24h +82.13%  mcap rank #24
+   4. Apro (AT)  price 0.15  24h +247.63%  mcap rank #388
+   5. Pudgy Penguins (PENGU)  price 0.0032  24h -2.77%  mcap rank #142
+   6. Starknet (STRK)  price 0.04  24h +2.27%  mcap rank #109
+   7. EVAA Protocol (EVAA)  price 0.70  24h +72.23%  mcap rank #909
+   8. Monad (MON)  price 0.0065  24h -10.58%  mcap rank #155
+   9. Solana (SOL)  price 57.47  24h -3.56%  mcap rank #7
+  10. Extended (XTEN)  price 0.14  24h -11.38%  mcap rank #414
+## SolScreener — report
+$ cat examples/sample-run.md
+
+# SolScreener — Solana Token Scan
+Generated: 2026-12-11 10:33 UTC
+Data: CoinGecko API, GeckoTerminal, Solana RPC
+(all live, no invented figures)
+
+| Token | Price | 24h | Mkt Cap | Score | Verdict |
+| USDT  | $1.00 | -0.01% | $171.82B | — | SKIP |
+| SOL   | $57.27 | -4.15% | $34.03B | 60.0 | WATCH |
+| CBBTC | $46.8K | -2.31% | $4.99B | 56.1 | AVOID |

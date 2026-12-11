@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="362" font-family="DejaVu Sans Mono, monospace" font-size="15">
+<rect width="100%" height="100%" rx="8" fill="#0d1117"/>
+<circle cx="28" cy="26" r="6" fill="#ff5f56"/>
+<circle cx="52" cy="26" r="6" fill="#ffbd2e"/>
+<circle cx="76" cy="26" r="6" fill="#27c93f"/>
+<text x="104" y="31" fill="#8b949e">solscreener — scan</text>
+<line x1="0" y1="48" x2="980" y2="48" stroke="#30363d"/>
+<text x="24" y="70" fill="#3fb950">$ python main.py scan --limit 5</text>
+<text x="24" y="93" fill="#e6edf3"></text>
+<text x="24" y="116" fill="#e6edf3">TOKEN                PRICE      24H        MCAP     VOL 24H         LIQ  TOP10  SCORE  VERDICT</text>
+<text x="24" y="139" fill="#e6edf3">USDT                 $1.00   -0.01%    $171.82B     $41.77B     $91.64M    n/a      —  SKIP</text>
+<text x="24" y="162" fill="#e6edf3">USDC                 $1.00   -0.01%    $69.62B     $12.62B    $290.31M    n/a      —  SKIP</text>
+<text x="24" y="185" fill="#e6edf3">SOL                 $57.27   -4.15%     $34.03B      $2.47B         n/a    n/a   60.0  WATCH</text>
+<text x="24" y="208" fill="#e6edf3">USD1                 $1.00   +0.00%      $2.09B    $512.55M     $22.71M    n/a      —  SKIP</text>
+<text x="24" y="231" fill="#ff7b72">CBBTC               $46.8K   -2.31%      $4.99B    $398.99M      $8.90M    n/a   56.1  AVOID</text>
+<text x="24" y="254" fill="#e6edf3"></text>
+<text x="24" y="277" fill="#e6edf3">  [i] SOL: NATIVE_ASSET — no mint/freeze authority by design.</text>
+<text x="24" y="300" fill="#ff7b72">  [!!] CBBTC: MINT_AUTHORITY_LIVE — supply can be inflated.</text>
+<text x="24" y="323" fill="#ff7b72">  [!!] CBBTC: FREEZE_AUTHORITY_LIVE — accounts can be frozen.</text>
+</svg>
